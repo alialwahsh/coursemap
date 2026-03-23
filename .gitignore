@@ -1,0 +1,4 @@
+out/
+*.db
+*.class
+.DS_Store
